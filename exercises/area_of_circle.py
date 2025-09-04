@@ -1,0 +1,10 @@
+# Area of circle = πr²
+
+import math
+
+radius = float(input("Enter the radius of the circle: "))
+
+# area = math.pi * radius**2
+area = math.pi * pow(radius, 2)
+
+print(f"The area is: {round(area, 2)}cm²")
